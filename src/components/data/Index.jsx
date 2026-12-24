@@ -5,6 +5,7 @@ import {
 	FaRegUser,
 	FaSteam,
 	FaInbox,
+	FaLinkedin,
 	FaEnvelope,
 	FaBriefcase,
 	FaBookOpen,
@@ -33,16 +34,17 @@ export const personalInfo = {
 			url: 'https://github.com/CastoloD10S',
 			icon: <FaGithub size={26} />,
 		},
+		
 		{
 			id: 2,
-			name: 'Steam',
-			url: 'https://steamcommunity.com/profiles/76561198084382525/',
-			icon: <FaSteam size={26} />,
-		},
+			name: 'Linkedin',
+			url: 'https://www.linkedin.com/in/franco-leiva-silva-7b0a4b1b9/',
+			icon: <FaLinkedin size={26} />,
+		}
 		
 	],
 	contactEmail: 'fleiva977@gmail.com',
-	phoneNumber: '+9 55132899',
+	
 	photoSrc: 'src/assets/profile.jpeg',
     
 };
@@ -105,21 +107,48 @@ export const projects = [
 
 //experiencia
 export const experience = [
+
 	{
 		id: 1,
+		company: 'Ripley',
+		role: 'Asistente de ventas',
+		period: '2016-2019',
+
+	},
+
+	{
+		id: 2,
+		company: 'Wallmart Peñaflor',
+		role: 'Reponedor',
+		period: '2019'
+
+	},
+	
+	{
+		id: 3,
+		company: 'CasaIdeas',
+		role: 'Asistente de ventas',
+		period: '2020'
+
+	},
+
+	{
+		id: 4,
 		company: 'Industrias de alimentos Arcor Dos en Uno',
-		position: 'Analista de exportaciones',
+		role: 'Analista de exportaciones',
 		period: '2021-2024',
 		description: 'Encargado de gestionar y coordinar las exportaciones de productos alimenticios, asegurando el cumplimiento de normativas internacionales y optimizando los procesos logísticos para garantizar entregas eficientes y a tiempo.',
 	},
 
 	{
-		id: 2,
+		id: 5,
 		company: 'Homecenter Sodimac',
-		position: 'Operativo prevencion perdidas',
+		role: 'Operativo prevencion perdidas',
 		period: '2025-presente',
 		description: 'Encargado de velar por el cumplimiento los protocolos de seguridad y prevencion de perdidas en la tienda',
 	}
+
+	
 ]
 
 //habilidades
