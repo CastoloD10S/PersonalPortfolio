@@ -10,7 +10,7 @@ export const Header = () => {
         <img
           src={photoSrc}
           alt={name}
-          className="size-32 rounded-full border-4 border-black object-cover sm:size-50"
+          className="size-32 rounded-full border-4 border-black object-cover sm:size-40"
         />
       </div>
 
