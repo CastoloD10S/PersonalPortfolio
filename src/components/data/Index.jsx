@@ -45,7 +45,7 @@ export const personalInfo = {
 	],
 	contactEmail: 'fleiva977@gmail.com',
 	
-	photoSrc: 'src/assets/profile.jpeg',
+	photoSrc: 'src/assets/profile.png',
     
 };
 
